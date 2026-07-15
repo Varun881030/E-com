@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">ShopEase</div>
+
+    <nav>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="cart-btn">
+      🛒<span id="cartCount">0</span>
+    </div>
+
+  </header>
+  <section class="hero">
+    <h1>Discover Your Next Favorite Thing</h1>
+    <p>Curated collections and premium products.</p>
+
+    <input type="text" id="searchInput" placeholder="Search products...">
+  </section>
+
+  <main>
+
+    <section id="products" class="products">
+    </section>
+
+    <!-- Right-side cart drawer -->
+    <section id="cart" class="cart" aria-hidden="true">
+      <div id="cartOverlay" class="cart-overlay" aria-hidden="true"></div>
+
+      <aside class="cart-drawer" role="dialog" aria-label="Shopping cart">
+        <div class="cart-drawer-header">
+          <h2>🛒 Your Cart</h2>
+          <button id="cartCloseBtn" class="cart-close" aria-label="Close cart">✕</button>
+        </div>
+
+        <ul id="cartItems" class="cart-items"></ul>
+
+        <div class="cart-footer">
+          <div class="cart-total">
+            <span>Subtotal</span>
+            <strong id="cartTotal">$0.00</strong>
+          </div>
+
+          <a id="buyLink" class="buy-link" href="https://example.com/checkout" target="_blank" rel="noopener">
+            Buy / Checkout
+          </a>
+        </div>
+      </aside>
+    </section>
+
+    <section id="about" class="about">
+
+
+      <h2>About ShopEase</h2>
+
+      <p>
+        ShopEase provides 💎 premium products with
+        modern design and best quality at affordable prices.
+      </p>
+
+      <div class="features">
+
+        <div class="card">
+          <h3>🚚 Fast Delivery</h3>
+          <p>Quick delivery to your location.</p>
+        </div>
+
+        <div class="card">
+          <h3>💎 Premium Quality</h3>
+          <p>Top quality verified products.</p>
+        </div>
+
+        <div class="card">
+          <h3>🔒 Secure Payments</h3>
+          <p>100% safe payment methods.</p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="contact" class="contact">
+
+      <h2>Contact Us</h2>
+
+      <form>
+
+        <input type="text" placeholder="Your Name">
+
+        <input type="email" placeholder="Your Email">
+
+        <textarea placeholder="Message"></textarea>
+
+        <button>
+          Send Message
+        </button>
+
+      </form>
+
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 ShopEase
+  </footer>
+
+  <script src="app.js"></script>
+
+</body>
+
+</html>
